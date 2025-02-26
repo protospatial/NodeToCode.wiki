@@ -4,7 +4,7 @@
 
 # Welcome to Node to Code!
 
-First off, thank you for your interest (and hopefully investment!) in Node to Code to help accelerate your Unreal Engine development workflow. Whether you're a technical designer looking to quickly squeeze more performance from your existing Blueprint systems, a Blueprint wizard eager for a unique way to learn C++, or a professional UE developer seeking to spend less time on Blueprint-to-C++ translations, you're in the right place.
+First off, thank you for your interest in Node to Code to help accelerate your Unreal Engine development workflow. Whether you're a technical designer looking to quickly squeeze more performance from your existing Blueprint systems, a Blueprint wizard eager for a unique way to learn C++, or a professional UE developer seeking to spend less time on Blueprint-to-C++ translations, you're in the right place.
 
 ## About This Documentation
 
