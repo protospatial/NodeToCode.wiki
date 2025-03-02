@@ -10,12 +10,6 @@ The plugin serves as a translation layer between Unreal Engine's visual Blueprin
 
 ## Key Benefits
 
-### Performance Optimization
-
-- Quickly translate computationally expensive Blueprint systems into C++ code, reducing overhead and improving runtime efficiency
-- Maintain the logic of your proven Blueprint implementations while gaining native code performance
-- Identify opportunities for optimization during the translation process
-
 ### Enhanced Readability
 
 - Convert unwieldy or complex Blueprint graphs into clean, structured code that's easier to review, understand, and maintain
@@ -35,6 +29,12 @@ The plugin serves as a translation layer between Unreal Engine's visual Blueprin
 - Learn best practices through AI-assisted translations
 - Bridge the knowledge gap between visual and text-based programming
 - Use generated code as a foundation for learning more advanced C++ concepts
+
+### Performance Optimization
+
+- Quickly translate computationally expensive Blueprint systems into C++ code, reducing overhead and improving runtime efficiency
+- Maintain the logic of your proven Blueprint implementations while gaining native code performance
+- Identify opportunities for optimization during the translation process
 
 ## How It Works
 
