@@ -6,6 +6,7 @@
 * [Why I Made This](Why-I-Made-This)
 * [Key Features](Key-Features)
 * [Who Should Use Node to Code?](Who-Should-Use-Node-to-Code)
+* [Latest Updates](Latest-Updates)
 </details>
 
 <details>
