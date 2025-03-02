@@ -25,14 +25,14 @@ The plugin serves as a translation layer between Unreal Engine's visual Blueprin
 
 ### Learning Unreal C++
 
-- See how Blueprint nodes translate to actual Unreal Engine C++ code
+- See how your Blueprint systems translate to actual Unreal Engine C++ code
 - Learn best practices through AI-assisted translations
 - Bridge the knowledge gap between visual and text-based programming
 - Use generated code as a foundation for learning more advanced C++ concepts
 
 ### Performance Optimization
 
-- Quickly translate computationally expensive Blueprint systems into C++ code, reducing overhead and improving runtime efficiency
+- Quickly translate heavier Blueprint systems into their C++ counterparts, ultimately reducing game thread overhead
 - Maintain the logic of your proven Blueprint implementations while gaining native code performance
 - Identify opportunities for optimization during the translation process
 
