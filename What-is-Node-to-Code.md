@@ -2,7 +2,7 @@
 ***
 
 
-Node to Code is a powerful Unreal Engine plugin that transforms your Blueprint event graphs, functions, macros, composite graphs, and more into contextual C++ code through tightly integrated UE Blueprint editor systems and LLM-powered translation. By leveraging state-of-the-art cloud-based _or_ local LLMs of **_your_** choosing, it offers a streamlined and flexible path to harness the iteration speeds of Blueprint scripting and the performance benefits of C++... and much more.
+Node to Code is a powerful Unreal Engine plugin that transforms your Blueprint event graphs, functions, macros, composite graphs, and more into contextual C++ code through tightly integrated UE Blueprint editor systems and LLM-powered translation. By leveraging state-of-the-art cloud-based _or_ local LLMs of **_your_** choosing, it offers an intuitive path to harness the iteration speeds and system visualization of Blueprint scripting while maintaining the readability, portability, and performance benefits of C++.
 
 ## Core Purpose
 
