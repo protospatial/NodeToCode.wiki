@@ -12,7 +12,7 @@ The plugin serves as a translation layer between Unreal Engine's visual Blueprin
 
 ### Enhanced Readability
 
-- Convert unwieldy or complex Blueprint graphs into clean, structured code that's easier to review, understand, and maintain
+- Convert unwieldy or complex Blueprint graphs into clean, structured code/pseudocode that's easier to review, understand, and maintain
 - Make your game systems more maintainable and easier to review
 - Facilitate better documentation and version control through text-based representations
 
