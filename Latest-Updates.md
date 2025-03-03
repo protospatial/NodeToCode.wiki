@@ -1,3 +1,9 @@
+# Version 1.1.1 (2025-03-03)
+## Maintenance 
+- Better error handling for cases of malformed/incorrectly formatted LLM responses
+- Fixed Logging MinSeverity setting not persisting between editor sessions
+- Fixed debug console window appearing in UE 5.5
+
 # Version 1.1.0 (2025-03-02)
 
 ## New Features
