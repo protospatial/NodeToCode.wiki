@@ -22,6 +22,7 @@
 
 * [Accessing & Triggering Translation](Accessing-and-Triggering-Translation)
 * [Viewing the Results](Viewing-the-Results)
+* [Utilizing Saved Translations](Utilizing-Saved-Translations)
 * [Copy & Integrate](Copy-&-Integrate)
 </details>
 
