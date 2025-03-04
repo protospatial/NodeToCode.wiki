@@ -107,14 +107,14 @@ When using local LLM processing through Ollama, unique issues may arise:
    - Check model selection and availability
 
 3. **Reduce Complexity**
-   ```
-   Tip: Start with a simple graph translation to establish baseline functionality
-   before attempting more complex translations.
-   ```
    - Lower translation depth
    - Remove reference files
    - Simplify Blueprint graph
    - Split into smaller translations
+
+> [!NOTE]
+>  Tip: Start with a simple graph translation to establish baseline functionality
+>  before attempting more complex translations.
 
 ## Prevention Tips
 
