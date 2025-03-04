@@ -9,19 +9,20 @@ After translation completes, you'll see the code appear within the Node to Code 
     - Displays the translated code with basic syntax highlighting
     - Supports scrolling for longer translations
     - Basic text editing capabilities
-    - Copy the current text in the code editor to the system clipboard - **(1a)** 
+    - **(1a)**: Copy the current text in the code editor to the system clipboard
 2. [**Switching Between Implementation & Declaration**](Top-Navbar-Overview#b-implementation--declaration-tabs-center)
-    - Implementation tab (for .cpp file content) - **(2a)** 
-    - Declaration tab (for .h file content) - **(2b)** 
+    - **(2a)**: Implementation tab (for .cpp file content)
+    - **(2b)**: Declaration tab (for .h file content)
 3. [**Translations Browser**](Top-Navbar-Overview#a-translations-browser-left)
-    - Browse and open other nested graphs included in your translation - **(3a)**
-    - View what the estimated translation cost was in USD - **(3b)** 
+    - **(3a)**: Browse and open other nested graphs included in your translation
+    - **(3b)**: View what the estimated translation cost was in USD 
+    - **(3c)**: Browse the local path of your [latest Blueprint translation files](Utilizing-Saved-Translations) 
 4. [**Implementation Notes**](Implementation-Notes)
     - Additional context from the LLM
     - Usage suggestions
     - Integration tips
     - Potential optimization notes
-    - Copy the current text in the implementation notes to the system clipboard - **(4a)** 
+    - **(4a)**: Copy the current text in the implementation notes to the system clipboard
 5. [**Editor Styling**](Top-Navbar-Overview#d-styling-button-far-right)
     - Adjust the code editor font size
     - Change the current theme
