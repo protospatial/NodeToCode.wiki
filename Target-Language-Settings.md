@@ -10,6 +10,7 @@ Choose the output programming language:
 - Python (For external tool development)
 - JavaScript (Web-based tools or external systems)
 - Swift (VisionOS or iOS)
+- Pseudocode (Great for communicating language-agnostic code!)
 
     <p align="left">
         <img src="https://github.com/protospatial/NodeToCode/blob/main/assets/Image_NodeToCode_TargetLanguages.png" alt="Node to Code header" width="400">
