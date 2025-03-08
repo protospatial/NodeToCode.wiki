@@ -1,3 +1,38 @@
+# Version 1.2.0 (2025-03-07)
+
+## New Features
+
+### Automatic Blueprint Struct & Enum Collection!
+- Automatically collects and processes Blueprint-defined structs and enums in your Blueprint graphs
+- Includes struct members with full type information and metadata
+- Supports nested struct and enum types
+- Adds struct and enum definitions to generated code output
+
+### Enhanced System Prompts
+- Updated prompts for all supported languages to handle struct and enum definitions
+
+## Improvements
+
+### LLM Provider Architecture
+- Implemented new base LLM service class for better shared functionality across providers
+- Added centralized provider registry for easier provider maintenance/expansion
+- Created unified payload builder system for more consistent request formatting
+- Standardized error handling and response parsing across providers
+
+### Node Processing System
+- Introduced processor factory pattern for node type handling
+- Added specialized processors for different node categories
+- Improved node type detection and classification
+- Enhanced pin type compatibility checking
+- Added comprehensive validation system for nodes, pins, and graphs
+
+## Maintenance
+- Fixed UE 5.5 issues with config file saving
+- Refactored node type helper into registry pattern
+- Improved error logging and debug information
+- Separated N2CBlueprint validation logic into dedicated validator classes
+- Improved JSON response handling and error recovery
+
 # Version 1.1.1 (2025-03-03)
 ## Maintenance 
 - Better error handling for cases of malformed/incorrectly formatted LLM responses
