@@ -1,3 +1,31 @@
+# Version 1.2.1 (2025-03-29)
+
+## New Features
+
+### Copy N2C JSON to Clipboard 
+- Quickly copy any blueprint to your clipboard in same format that's used for LLM translations
+	- `Copy Blueprint JSON` is now the third option in the Node to Code dropdown where you'll already find options for opening the the NodeToCode Editor or starting a Translation 
+	- Thanks to @YakovAU for your contribution!
+- Perfect for external use with other LLM chat interfaces
+### Choose a custom path for your saved translations
+- Now instead of every translation only being saved to your project's Saved/NodeToCode folder, you can now pick any path on any drive to save your translations to!
+- This can be great for tracking blueprint changes via version control in a more compact format, use with external documentation, lightweight backups, and more
+
+## Improvements
+
+### Added Support for Gemini 2.5
+- Now Google's latest state of the art (and currently free) thinking model is now supported via the plugin settings!
+
+## Maintenance
+- Fixed the N2CPinValidator from outright preventing a translation from proceeding due to edge cases with some blueprint pins. Now potentially flawed pins will be flagged as warnings in the output log by the validator, but the translation request will proceed.
+- The `Use Less CPU when in Background` editor setting is now force enabled when opening the editor with the NodeToCode plugin installed and enabled to prevent edge cases of translations failing or hanging if the editor is not currently focused.
+- Fixed HTTP activity timeouts not being able exceed 30s
+	- This would prevent some Ollama requests to always fail due to responses taking longer than 30s
+- Fixed API keys not always persisting between editor sessions in UE 5.4+. Now API keys are stored in %project_root%/Saved/NodeToCode/User/secrets.json
+	- This is to reduce the chances of accidentally pushing your API keys to a repo as long as your default .gitignore or .p4ignore is setup correctly
+- Fixed custom Ollama endpoints not being properly initialized with N2COllamaService causing a fallback to the default Ollama endpoint
+- Fixed saved translations path not opening on Mac
+
 # Version 1.2.0 (2025-03-07)
 
 ## New Features
