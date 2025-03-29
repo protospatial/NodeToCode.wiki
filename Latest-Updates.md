@@ -4,7 +4,7 @@
 
 ### Copy N2C JSON to Clipboard 
 - Quickly copy any blueprint to your clipboard in same format that's used for LLM translations
-	- `Copy Blueprint JSON` is now the third option in the Node to Code dropdown where you'll already find options for opening the the NodeToCode Editor or starting a Translation 
+	- `Copy Blueprint JSON` is now the third option in the Node to Code dropdown where you'll already find options for opening the NodeToCode Editor or starting a translation 
 	- Thanks to @YakovAU for your contribution!
 - Perfect for external use with other LLM chat interfaces
 ### Choose a custom path for your saved translations
@@ -18,8 +18,8 @@
 
 ## Maintenance
 - Fixed the N2CPinValidator from outright preventing a translation from proceeding due to edge cases with some blueprint pins. Now potentially flawed pins will be flagged as warnings in the output log by the validator, but the translation request will proceed.
-- The `Use Less CPU when in Background` editor setting is now force enabled when opening the editor with the NodeToCode plugin installed and enabled to prevent edge cases of translations failing or hanging if the editor is not currently focused.
-- Fixed HTTP activity timeouts not being able exceed 30s
+- The `Use Less CPU when in Background` editor setting is now force enabled when opening the editor with the NodeToCode plugin installed in order to prevent edge cases of translations failing or hanging if the editor is not currently focused.
+- Fixed HTTP activity timeouts not being able to exceed 30s
 	- This would prevent some Ollama requests to always fail due to responses taking longer than 30s
 - Fixed API keys not always persisting between editor sessions in UE 5.4+. Now API keys are stored in %project_root%/Saved/NodeToCode/User/secrets.json
 	- This is to reduce the chances of accidentally pushing your API keys to a repo as long as your default .gitignore or .p4ignore is setup correctly
