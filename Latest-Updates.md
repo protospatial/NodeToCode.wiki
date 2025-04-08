@@ -1,3 +1,10 @@
+# Version 1.2.2 (2025-04-08)
+
+## Maintenance
+
+- Fixed the HttpTimeout config notification not closing automatically after 10 seconds
+- Fixed the Http DefaultEngine.ini config properties not persisting between UE 5.5 editor sessions, causing the HttpTimeout notification to reappear
+
 # Version 1.2.1 (2025-03-29)
 
 ## New Features
