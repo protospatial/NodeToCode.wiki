@@ -5,7 +5,8 @@
 - **System Requirements:** 
 	- Windows/Linux: 24GB+ VRAM recommended or similar ARM unified memory architecture
 	- An Apple Mac with 24GB+ of unified memory is also a very viable option.
-	- NOTE: Just as with Ollama, the amount, type, and speed of memory your LLM is loaded onto (alongside other system specs) will greatly impact not only the speed of translations, but also the model (and its capabilities) that you can feasibly run.
+> [!NOTE]
+> Just as with Ollama, the amount, type, and speed of memory your LLM is loaded onto (alongside other system specs) will greatly impact not only the speed of translations, but also the model (and its capabilities) that you can feasibly run.
 
 ### 2. Download a Model
 - Launch LM Studio and use the search page (Purple button) to find models (e.g., "qwen3-32b") that will work with your system (Reasoning models above 14b parameters are bare minimum for small blueprint graphs)
@@ -24,7 +25,9 @@
 	- Click the `Settings` button to the right of that toggle and make sure `Just-In-Time Model Loading` is enabled
 	- Make sure your local server address is `http://127.0.0.1:1234` at the top right of the window.
 - **Option B**: Use CLI: `lms server start` (requires CLI bootstrap: `~/.lmstudio/bin/lms bootstrap`)
-- Default server will run on `http://localhost:1234`
+
+> [!NOTE]
+> Default server will run on `http://localhost:1234`
 
 ### 4. Configure NodeToCode
 - In the Unreal Engine Editor, go to **Edit → Project Settings → Plugins → Node to Code**
