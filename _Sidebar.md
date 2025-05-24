@@ -14,6 +14,7 @@
 
 * [Plugin Installation](Plugin-Installation)
 * [Initial Configuration](Initial-Configuration)
+* [LM Studio Quick Start](LM-Studio-Quick-Start)
 * [Plugin Updates](Plugin-Updates)
 </details>
 
