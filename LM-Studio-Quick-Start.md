@@ -4,7 +4,7 @@
 - Visit [https://lmstudio.ai/](https://lmstudio.ai/) and download for your platform (Windows, macOS, Linux)
 - **System Requirements:** 
 	- Windows/Linux: 24GB+ VRAM recommended or similar ARM unified memory architecture
-	- An Apple Mac with 24GB+ of unified memory is also a very viable option.
+	- An Apple Silicon Mac with 24GB+ of unified memory is also a very viable option.
 > [!NOTE]
 > Just as with Ollama, the amount, type, and speed of memory your LLM is loaded onto (alongside other system specs) will greatly impact not only the speed of translations, but also the model (and its capabilities) that you can feasibly run.
 
