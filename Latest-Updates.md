@@ -1,3 +1,41 @@
+# Version 1.2.3 (2025-05-24)
+
+## New Features
+
+### LM Studio Support
+- **LM Studio is now supported as a local LLM provider!**
+- Visit this [LM Studio Quick Start](LM-Studio-Quick-Start) page in the Wiki to get up and running
+
+### Prepended Model Commands for Local Providers
+- **Control reasoning models with command prefixes** for both Ollama and LM Studio
+- **Ollama**: Configure `PrependedModelCommand` in Ollama settings
+- **LM Studio**: Configure `LMStudioPrependedModelCommand` in plugin settings
+- **Common use cases:**
+  - `/no_think` - Disable thinking for faster responses with Qwen3 models
+  - Custom reasoning control commands for other current, or future models
+- Commands are automatically prepended to translation requests with proper formatting
+
+## Improvements
+
+### Newly Supported Models
+#### Anthropic
+- **Claude 4 Sonnet** (`claude-4-sonnet-20250514`) - Now the default Anthropic model
+- **Claude 4 Opus** (`claude-4-opus-20250514`) - SOTA model for the most complex blueprint translations
+#### OpenAI
+  - **o4-mini** (`o4-mini`) - New default OpenAI model
+  - **o3** (`o3`) - OpenAI's latest flagship reasoning model
+  - **GPT-4.1** (`gpt-4.1`) - Latest GPT-4 iteration
+#### Gemini
+- **Gemini 2.5 Flash Preview** (`gemini-2.5-flash-preview-05-20`) - Free tier model with excellent performance
+- **Updated Gemini 2.5 Pro** to latest version (`gemini-2.5-pro-preview-05-06`)
+	- Note: Gemini 2.5 Pro through API is no longer free, so prices have been updated to match
+
+## Maintenance
+- Added proper pricing initialization for new OpenAI Anthropic models
+- Enhanced payload builder with LM Studio-specific configuration
+
+---
+
 # Version 1.2.2 (2025-04-08)
 
 ## Maintenance
